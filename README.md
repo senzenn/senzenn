@@ -1,43 +1,77 @@
-## 󰀻 Environment
+<div align="center">
 
-| Icon | Name            | Description |
-|------|----------------|-------------|
-|     | **IDE**         | Neovim |
-|     | **Package Manager** | Nix + brew |
-|     | **OS**          | Arch / MacOS |
-|     | **Git**         | Git + GitHub |
-|     | **Terminal**    | Ghostty with  tmux |
+# Aditya Singh
 
----
+**Solana protocol engineer · Rust · open-source infrastructure**
 
-##  Webdev Projects
+Building indexers, parsers, and DeFi primitives at the protocol layer.
+Native Rust over frameworks.
 
-| Icon | Project | Description |
-|------|---------|-------------|
+[![X](https://img.shields.io/badge/-@AdityaPlusp-000000?style=flat&logo=x&logoColor=white)](https://x.com/AdityaPlusp)
+[![GitHub followers](https://img.shields.io/github/followers/senzenn?style=flat&label=followers&color=181717&logo=github)](https://github.com/senzenn)
 
-| 󰠄 | [**Artisan Shader**](https://artisan-shader-nextjs.vercel.app) | Shader generator site with custom config controls |
-| 󰠄 | [**Project Showcase**](https://project-showcase-amber.vercel.app) | Frontend for showcasing projects |
-
+</div>
 
 ---
 
-##  Rust Projects
+## About
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/senzenn/rust-rest-api-axum/main/rustacean-flat-happy.svg" alt="Rust Ferris" width="50"/>
-  <img src="https://raw.githubusercontent.com/solana-labs/solana/master/assets/solana-logo.svg" alt="Solana" width="50"/>
-</p>
+I work on Solana data infrastructure and on-chain primitives — Yellowstone gRPC streaming, DEX parsing, medallion-architecture pipelines, and CLMM-style AMMs in native Rust. Most of what I build is open source.
 
-| Icon | Project | Description |
-|------|---------|-------------|
-|  | [**Axum JWT Backend**](https://github.com/senzenn/Axum-simple-jwt-based-backend/tree/main/backend) | Axum-based JWT auth API |
-|  | [**Rust Axum REST API**](https://github.com/senzenn/rust-rest-api-axum) | Simple REST API in Axum |
-|  | [**Rust Dice Game**](https://github.com/senzenn/rust-dice) | CLI dice game in Rust |
-|  | [**Axum Server & Client Testing**](https://github.com/senzenn/axum-server-client) | Testing setup with Axum, tmux, and HTTP clients |
-|  | [**Rust Indexer**](https://github.com/senzenn/rust-indexer) | Fast blockchain indexer in Rust |
-|  | [**Rust Order Book**](https://github.com/senzenn/rust-order-book) | High-performance order book in Rust |
-|  | [**gRPC Indexer**](https://github.com/senzenn/grpc-indexer) | Scalable gRPC-based blockchain indexer in Rust |
+Currently focused on token security analytics, multi-DEX trade indexing, and the boring-but-critical glue that makes real-time on-chain data usable.
 
 ---
 
-[**GitHub Profile → senzenn**](https://github.com/senzenn)
+## Featured work
+
+### Solana gRPC Indexer · [`Solana-gRPC_indexer-Rust`](https://github.com/senzenn/Solana-gRPC_indexer-Rust) <sub>★ 112</sub>
+Real-time Solana account & transaction streaming via Yellowstone gRPC. Multi-tier caching, account tracking, and indexing — designed for the workloads RPC nodes can't handle alone.
+
+### Concentrated Liquidity AMM · [`clmm-rust`](https://github.com/senzenn/clmm-rust) <sub>★ 16</sub>
+CLMM implementation on Solana in **pure Rust, no Anchor**. Custom pool/position/tick management, native account handling — written to understand Uniswap V3-style math at the program level.
+
+### MultiSig Vault · [`MultiSig-vault-Solana`](https://github.com/senzenn/MultiSig-vault-Solana) <sub>★ 23</sub>
+Multi-signature vault program in native Solana Rust. Threshold approvals, proposal lifecycle, replay protection.
+
+### Order Book Engine · [`rust-order-book`](https://github.com/senzenn/rust-order-book) <sub>★ 24</sub>
+Matching engine with price-time priority. Built for throughput — the kind of structure you'd drop behind a CLOB DEX.
+
+> A full list lives on the [repositories tab](https://github.com/senzenn?tab=repositories).
+
+---
+
+## Stack
+
+**Core:** Rust · Solana programs (native, no Anchor) · Tokio · Axum
+**Data:** Yellowstone gRPC · TimescaleDB · PostgreSQL · Redis · S3/Parquet
+**Observability:** Prometheus · Grafana · HAProxy
+**Ecosystem:** SPL · Token-2022 · Raydium · Orca · Meteora · PumpFun · Jito
+
+---
+
+## Environment
+
+| | |
+|---|---|
+| **Editor** | Neovim |
+| **Shell** | Ghostty + tmux |
+| **OS** | Arch Linux · macOS |
+| **Packages** | Nix · Homebrew |
+| **VCS** | Git · GitHub |
+
+---
+
+## Stats
+
+<div align="center">
+
+![senzenn's stats](https://github-readme-stats.vercel.app/api?username=senzenn&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
+![senzenn's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=senzenn&layout=compact&theme=transparent&hide_border=true&langs_count=6)
+
+</div>
+
+---
+
+<div align="center">
+<sub>github.com/<a href="https://github.com/senzenn">senzenn</a></sub>
+</div>
