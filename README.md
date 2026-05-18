@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/rust-lang/rust-artwork/master/logo/rust-logo-256x256-blk.png" width="64" alt="Rust" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/solana-labs/solana/master/assets/solana-logo.svg" width="180" alt="Solana" />
+
+<br/><br/>
+
 # Aditya Singh
 
 **Solana protocol engineer · Rust · open-source infrastructure**
@@ -7,8 +13,8 @@
 Building indexers, parsers, and DeFi primitives at the protocol layer.
 Native Rust over frameworks.
 
-[![X](https://img.shields.io/badge/-@AdityaPlusp-000000?style=flat&logo=x&logoColor=white)](https://x.com/AdityaPlusp)
-[![GitHub followers](https://img.shields.io/github/followers/senzenn?style=flat&label=followers&color=181717&logo=github)](https://github.com/senzenn)
+<a href="https://x.com/AdityaPlusp"><img src="https://img.shields.io/badge/-@AdityaPlusp-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://github.com/senzenn"><img src="https://img.shields.io/github/followers/senzenn?style=flat&label=followers&color=181717&logo=github" alt="GitHub followers" /></a>
 
 </div>
 
@@ -42,10 +48,12 @@ Matching engine with price-time priority. Built for throughput — the kind of s
 
 ## Stack
 
-**Core:** Rust · Solana programs (native, no Anchor) · Tokio · Axum
-**Data:** Yellowstone gRPC · TimescaleDB · PostgreSQL · Redis · S3/Parquet
-**Observability:** Prometheus · Grafana · HAProxy
-**Ecosystem:** SPL · Token-2022 · Raydium · Orca · Meteora · PumpFun · Jito
+| Layer | Tools |
+|---|---|
+| **Core** | Rust · Solana programs (native, no Anchor) · Tokio · Axum |
+| **Data** | Yellowstone gRPC · TimescaleDB · PostgreSQL · Redis · S3 / Parquet |
+| **Observability** | Prometheus · Grafana · HAProxy |
+| **Ecosystem** | SPL · Token-2022 · Raydium · Orca · Meteora · PumpFun · Jito |
 
 ---
 
@@ -65,8 +73,8 @@ Matching engine with price-time priority. Built for throughput — the kind of s
 
 <div align="center">
 
-![senzenn's stats](https://github-readme-stats.vercel.app/api?username=senzenn&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
-![senzenn's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=senzenn&layout=compact&theme=transparent&hide_border=true&langs_count=6)
+<img src="https://github-readme-stats.vercel.app/api?username=senzenn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="senzenn's stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=senzenn&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="senzenn's top languages" height="165" />
 
 </div>
 
